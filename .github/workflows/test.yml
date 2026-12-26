@@ -25,6 +25,7 @@ jobs:
           - "3.3"
           - "3.4"
           - "4.0"
+          - "4.1"
         gemfile:
           - activerecord_8_0
           - activerecord_8_1
